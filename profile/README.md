@@ -10,11 +10,11 @@ Web platforms · Mobile apps · Custom software · UI/UX design
 
 <br />
 
-[![Website](https://img.shields.io/badge/Website-framyxtech.com-161616?style=for-the-badge)](https://framyxtech.com)
-[![K-Prep](https://img.shields.io/badge/K--Prep-kprep.in-C24E5C?style=for-the-badge)](https://kprep.in)
-[![DevScape](https://img.shields.io/badge/DevScape-devscape.framyxtech.com-5B7A5E?style=for-the-badge)](https://devscape.framyxtech.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Framyx_Technology-22301F?style=for-the-badge)](https://www.linkedin.com/company/framyx-technology)
-[![Instagram](https://img.shields.io/badge/Instagram-@framyxtech-E9997C?style=for-the-badge)](https://www.instagram.com/framyxtech)
+[![Website](https://img.shields.io/badge/Website-framyxtech.com-343B1C?style=for-the-badge)](https://framyxtech.com)
+[![K-Prep](https://img.shields.io/badge/K--Prep-kprep.in-316FB8?style=for-the-badge)](https://kprep.in)
+[![DevScape](https://img.shields.io/badge/DevScape-devscape.framyxtech.com-5E6448?style=for-the-badge)](https://devscape.framyxtech.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Framyx_Technology-316FB8?style=for-the-badge)](https://www.linkedin.com/company/framyx-technology)
+[![Instagram](https://img.shields.io/badge/Instagram-@framyxtech-757B61?style=for-the-badge)](https://www.instagram.com/framyxtech)
 
 </div>
 
@@ -55,11 +55,11 @@ One place for developers to discover, learn, solve, save and manage technical kn
 
 ## Our stack
 
-![Next.js](https://img.shields.io/badge/Next.js-161616?style=flat-square&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-22301F?style=flat-square&logo=react&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-5B7A5E?style=flat-square&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-C24E5C?style=flat-square&logo=tailwindcss&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-E9997C?style=flat-square&logo=react&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-343B1C?style=flat-square&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-316FB8?style=flat-square&logo=react&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-5E6448?style=flat-square&logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-757B61?style=flat-square&logo=tailwindcss&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-2C6DB5?style=flat-square&logo=react&logoColor=white)
 
 ---
 
