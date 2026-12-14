@@ -38,6 +38,46 @@ One place for developers to discover, learn, solve, save and manage technical kn
 
 ---
 
+## Collaborate with us
+
+This organization is the home of Framyx products, KlimbiX student projects, and open collaboration around them. If you build, design, write, mentor or learn — there is a place for you here.
+
+**Who can collaborate**
+
+- **KlimbiX students** — share your domain project, get mentor reviews, and build in public
+- **Mentors** — review projects, open issues, and guide students through pull requests
+- **Developers, designers & creators** — contribute to public repositories and product ideas
+- **Startups, businesses & colleges** — build a product with Framyx, or partner with K-Prep and KlimbiX
+
+**How it works**
+
+1. **Explore** — start with the repositories in this organization.
+2. **Discuss first** — for anything big, open an issue before writing code.
+3. **Branch & build** — keep changes small, focused and easy to review.
+4. **Open a pull request** — explain what changed, why, and add screenshots for visual work.
+5. **Review together** — a mentor or team member reviews, suggests, and merges when it is ready.
+
+Organization membership is by invitation. KlimbiX students are added by their mentor or the Framyx team — if you are part of KlimbiX and need access, ask your mentor.
+
+### Sharing a KlimbiX project
+
+- Name it clearly: `klimbix-<domain>-<project-name>`
+- Your README should cover the problem, features, tech stack, setup steps, and screenshots or a demo link
+- Commit in small, meaningful steps — your history is part of your work
+- Never commit secrets, `.env` files, passwords or anyone's personal data
+- Build original work, and credit every library, asset and teammate you use
+
+### Community
+
+- [Contributing guide](https://github.com/Framyx-Technology/.github/blob/main/CONTRIBUTING.md) — how to contribute, step by step
+- [Code of conduct](https://github.com/Framyx-Technology/.github/blob/main/CODE_OF_CONDUCT.md) — how we treat each other here
+- [Security policy](https://github.com/Framyx-Technology/.github/blob/main/SECURITY.md) — report a vulnerability privately
+- [Support](https://github.com/Framyx-Technology/.github/blob/main/SUPPORT.md) — where to ask for help
+
+Each repository carries its own license. If a repository has no license, all rights are reserved by Framyx Technology or the respective project owners.
+
+---
+
 ## What we do
 
 | Build | Design | Grow |
